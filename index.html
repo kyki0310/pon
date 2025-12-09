@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дана Север — Психология без лишних слов</title>
+    <!-- Подключение Google Fonts для типографики -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@300;400&family=Montserrat:wght@900&display=swap" rel="stylesheet">
+    <!-- Подключение наших стилей -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <!-- Логотип с контурным текстом -->
+            <h1>ДАНА СЕВЕР</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="nav-item">Статьи</a></li>
+                <li><a href="#" class="nav-item">Темы</a></li>
+                <li><a href="#" class="nav-item">Авторы</a></li>
+                <li><a href="#" class="nav-item">Подписка</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section fade-in-element">
+            <h1 class="hero-phrase">Вздох свежего воздуха для вашей души</h1>
+            <p class="tagline">Психология без лишних слов</p>
+            <button class="cta-button">Читать сейчас</button>
+        </section>
+
+        <section class="content-blocks">
+            <!-- Карточка статьи 1 (большая) -->
+            <article class="article-card card-large fade-in-element">
+                <div class="card-image" style="background-image: url('https://via.placeholder.com/600x400/8B5CF6/FFFFFF?text=Изображение 1');"></div>
+                <div class="card-text-overlay">
+                    <h2>Как обрести внутренний покой в цифровом мире</h2>
+                    <p>Исследуйте методы минимизации стресса и обретения гармонии.</p>
+                    <span class="views">2.4K просмотров</span>
+                </div>
+            </article>
+
+            <!-- Карточка статьи 2 -->
+            <article class="article-card card-small fade-in-element">
+                <div class="card-image" style="background-image: url('https://via.placeholder.com/300x200/F5F0E8/0A0A0A?text=Изображение 2');"></div>
+                <div class="card-text-overlay">
+                    <h2>Искусство быть собой</h2>
+                    <p>Путь к аутентичности и самопринятию.</p>
+                    <span class="views">1.8K просмотров</span>
+                </div>
+            </article>
+
+            <!-- Карточка статьи 3 -->
+            <article class="article-card card-medium fade-in-element">
+                <div class="card-image" style="background-image: url('https://via.placeholder.com/400x300/FFE5D9/0A0A0A?text=Изображение 3');"></div>
+                <div class="card-text-overlay">
+                    <h2>Сила осознанности: простые практики</h2>
+                    <p>Начните свой путь к более глубокому пониманию себя.</p>
+                    <span class="views">3.1K просмотров</span>
+                </div>
+            </article>
+
+            <!-- Карточка статьи 4 -->
+            <article class="article-card card-small fade-in-element">
+                <div class="card-image" style="background-image: url('https://via.placeholder.com/300x200/8B5CF6/FFFFFF?text=Изображение 4');"></div>
+                <div class="card-text-overlay">
+                    <h2>Границы: как их устанавливать и сохранять</h2>
+                    <p>Защитите свое ментальное пространство.</p>
+                    <span class="views">1.1K просмотров</span>
+                </div>
+            </article>
+
+            <!-- Карточка статьи 5 -->
+            <article class="article-card card-large fade-in-element">
+                <div class="card-image" style="background-image: url('https://via.placeholder.com/600x400/F5F0E8/0A0A0A?text=Изображение 5');"></div>
+                <div class="card-text-overlay">
+                    <h2>Эмоциональный интеллект: развиваем и применяем</h2>
+                    <p>Ключ к успешным отношениям и самопознанию.</p>
+                    <span class="views">2.9K просмотров</span>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Модальное окно (Popup) -->
+    <div id="welcomeModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-button">&times;</button>
+            <h2 class="modal-title">Добро пожаловать в Дана Север!</h2>
+            <p class="modal-text">
+                привет как дела еблан как тебе сайт предлогай что еще сделать
+            </p>
+            <p class="modal-text">
+                Продолжайте исследовать наши статьи, чтобы найти вдохновение и поддержку на пути к лучшей версии себя.
+            </p>
+            <!-- Здесь вы можете разместить любой другой текст или элементы, которые захотите -->
+            <button class="modal-action-button">Начать чтение</button>
+        </div>
+    </div>
+
+    <!-- Подключение нашего скрипта для интерактивности -->
+    <script src="script.js"></script>
+</body>
+</html>
